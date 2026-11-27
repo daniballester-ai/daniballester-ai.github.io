@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Danielle Magalhães Ballester — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: letter;
+      margin: 0.38in 0.46in;
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #FFFFFF;
+      color: #181622;
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 9pt;
+      line-height: 1.34;
+    }
+    a {
+      color: #4C1D95;
+      text-decoration: none;
+    }
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 2px solid #4C1D95;
+      padding-bottom: 7px;
+      margin-bottom: 9px;
+      gap: 12px;
+    }
+    .name {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 19pt;
+      font-weight: 700;
+      color: #14111F;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+    }
+    .headline {
+      font-size: 9.4pt;
+      font-weight: 600;
+      color: #5B21B6;
+      margin-top: 3px;
+    }
+    .contact {
+      text-align: right;
+      font-size: 8.2pt;
+      line-height: 1.42;
+      color: #3F3A52;
+    }
+    .contact a {
+      font-weight: 600;
+      color: #4C1D95;
+    }
+
+    /* Spotlight Box */
+    .spotlight {
+      background: #F6F3FF;
+      border: 1px solid #DDD6FE;
+      border-left: 3.5px solid #5B21B6;
+      border-radius: 5px;
+      padding: 7px 10px;
+      margin-bottom: 9px;
+    }
+    .spotlight-title {
+      font-size: 8.2pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #4C1D95;
+      margin-bottom: 2px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .spotlight p {
+      margin: 0;
+      font-size: 8.7pt;
+      color: #241F33;
+      line-height: 1.35;
+    }
+
+    /* Section Headings */
+    .sec-title {
+      font-size: 8.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #4C1D95;
+      border-bottom: 1px solid #E5E0EB;
+      padding-bottom: 2px;
+      margin: 8px 0 5px;
+    }
+
+    /* Publications */
+    .pub-item {
+      margin-bottom: 5px;
+    }
+    .pub-item:last-child {
+      margin-bottom: 0;
+    }
+    .pub-line {
+      font-size: 8.6pt;
+      color: #181622;
+    }
+    .pub-sub {
+      font-size: 8.1pt;
+      color: #4A445D;
+    }
+
+    /* Experience */
+    .job {
+      margin-bottom: 6.5px;
+    }
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 8.9pt;
+    }
+    .job-role {
+      font-weight: 700;
+      color: #14111F;
+    }
+    .job-company {
+      font-weight: 600;
+      color: #5B21B6;
+    }
+    .job-date {
+      font-size: 8pt;
+      color: #5E5873;
+      font-weight: 500;
+    }
+    ul.bullets {
+      margin: 2px 0 0;
+      padding-left: 14px;
+    }
+    ul.bullets li {
+      font-size: 8.45pt;
+      color: #2A2638;
+      margin-bottom: 1.8px;
+      line-height: 1.31;
+    }
+
+    /* Bottom Two Columns: Education & Skills */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 16px;
+      margin-top: 2px;
+    }
+    .edu-row {
+      margin-bottom: 3.8px;
+      font-size: 8.4pt;
+    }
+    .edu-row strong {
+      color: #14111F;
+    }
+    .edu-meta {
+      color: #524C66;
+      font-size: 8pt;
+    }
+    .skill-row {
+      margin-bottom: 4.5px;
+      font-size: 8.35pt;
+      color: #2A2638;
+      line-height: 1.32;
+    }
+    .skill-row strong {
+      color: #4C1D95;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div>
+      <div class="name">Danielle Magalhães Ballester</div>
+      <div class="headline">AI Researcher &amp; Senior Data Scientist &middot; Ph.D. Candidate in Behavioral &amp; Generative AI</div>
+    </div>
+    <div class="contact">
+      <div><a href="https://daniballester-ai.github.io/">daniballester-ai.github.io</a> &middot; <a href="mailto:danielleballester@gmail.com">danielleballester@gmail.com</a></div>
+      <div><a href="https://www.linkedin.com/in/daniballester/">linkedin.com/in/daniballester</a> &middot; <a href="https://github.com/daniballester-ai">github.com/daniballester-ai</a></div>
+      <div>Natal, RN, Brazil</div>
+    </div>
+  </header>
+
+  <section class="spotlight">
+    <div class="spotlight-title">
+      <span>Current Doctoral Research Spotlight &mdash; GameLab &amp; Metrópole IA (IMD / UFRN)</span>
+      <span><a href="https://daniballester-ai.github.io/#research">Research Overview &#8599;</a></span>
+    </div>
+    <p>
+      Investigating <strong>Digital Twins and generative multi-agent architectures for human behavior simulation</strong> in interactive and gamified environments at <strong>GameLab</strong> &amp; <strong>Metrópole IA</strong> (Digital Metropolis Institute, UFRN). Bridges empirical findings on human motivational architecture and decision-making (M.Sc. in Psychobiology, <em>N</em> = 340) with affective neuroscience and production LLM engineering. <em>Open to research collaborations, visiting/sandwich Ph.D. exchanges, and R&amp;D partnerships.</em>
+    </p>
+  </section>
+
+  <div class="sec-title">Selected Research &amp; Publications</div>
+  <div class="pub-item">
+    <div class="pub-line">
+      <strong>WiML @ NeurIPS 2026:</strong> Ballester, D. M., de Nader, M. V. P., Coltri, P. P., &amp; de Holanda, G. M. (2026). <em>&ldquo;Gen AI supporting agricultural practices in a changing climate: an experience in cocoa farming in southern Bahia, Brazil.&rdquo;</em>
+    </div>
+    <div class="pub-sub">Agent-orchestrated microservices, RAG with cross-source hallucination mitigation, citizen-science offline/online PWA, and LGPD compliance (<em>CacauClima</em>).</div>
+  </div>
+  <div class="pub-item">
+    <div class="pub-line">
+      <strong>Master's Thesis (UFRN, Mar 2026):</strong> Ballester, D. M. <em>&ldquo;Subjective Scarcity and Human Motivational Architecture: Cognitive Effects and Structural Differentiation of Fundamental Social Motives.&rdquo;</em> M.Sc. in Psychobiology (Advisor: Prof. F. N. Castro).
+    </div>
+    <div class="pub-sub">Empirical investigation (<em>N</em> = 340) combining experimental scarcity manipulation and linear mixed-effects models on human decision vigilance and social motives.</div>
+  </div>
+
+  <div class="sec-title">Professional Experience</div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-role">AI Researcher</span> &middot; <span class="job-company">FITec Labs</span></div>
+      <div class="job-date">Apr 2026 &ndash; Present &middot; Brazil</div>
+    </div>
+    <ul class="bullets">
+      <li>Conducting applied R&amp;D on Generative AI, multi-agent orchestration, RAG architectures, and cross-validation pipelines for hallucination mitigation in domain-critical systems, including climate-resilient agriculture (<em>CacauClima</em>, featured at WiML @ NeurIPS 2026).</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-role">Senior AI &amp; Business Intelligence Analyst</span> &middot; <span class="job-company">TP</span></div>
+      <div class="job-date">Jan 2025 &ndash; Feb 2026 &middot; São Paulo, Brazil</div>
+    </div>
+    <ul class="bullets">
+      <li>Architected an end-to-end enterprise knowledge automation platform leveraging LLMs, RAG, multi-agent workflows, Python APIs, and Vector Databases.</li>
+      <li>Deployed an Isolation Forest anomaly detection model on key operational KPIs (<strong>-92% manual analysis effort</strong>) and a 14-day Service Level regression model with explainability (<strong>+35% forecasting accuracy</strong>), alongside Star/Snowflake schemas, T-SQL ETL, and Power BI analytics.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-role">Data Scientist</span> &middot; <span class="job-company">Thoth Code Sharp Consultoria em Tecnologia</span></div>
+      <div class="job-date">Apr 2020 &ndash; Jan 2025 &middot; São Paulo, Brazil</div>
+    </div>
+    <ul class="bullets">
+      <li>Delivered statistically validated ML pipelines across industries: subscription churn prediction (<strong>92% recall</strong>, Streamlit dashboard), regional monthly retail sales time-series forecasting (<strong>-30% excess stock</strong>), and clinical hospital readmission risk modeling.</li>
+      <li>Co-developed personalized LLM + RAG architectures and multi-agent simulations to model and predict complex social interactions.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-role">Data Scientist (2019&ndash;2020) &amp; Developer Analyst (2017&ndash;2018)</span> &middot; <span class="job-company">3IS Software</span></div>
+      <div class="job-date">Aug 2017 &ndash; Feb 2020 &middot; São Paulo, Brazil</div>
+    </div>
+    <ul class="bullets">
+      <li>Built CRM-integrated customer clustering (<strong>+18% conversion</strong>), automated financial KPI reporting (<strong>-50% reporting time</strong>), employee attrition analytics (<strong>-12% turnover</strong>), and digital ad-spend optimization (<strong>+20% ROI</strong>).</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-head">
+      <div><span class="job-role">Earlier Career: Software Engineering, Agile Leadership &amp; University Teaching</span></div>
+      <div class="job-date">2003 &ndash; 2017 &middot; Brazil</div>
+    </div>
+    <ul class="bullets">
+      <li><strong>Co-Founder &amp; SCRUM Trainer, IGNIÇÃO GP (2014&ndash;2017)</strong>; <strong>Full Professor of IT &amp; Systems Analysis, UNIP (2013&ndash;2014:</strong> UML, Systems Analysis, Project Management); <strong>Senior Software Engineer (2003&ndash;2014:</strong> .NET/C# &amp; Delphi ERPs, custom ORM, SQL tuning, Unity3D facility simulation).</li>
+    </ul>
+  </div>
+
+  <div class="bottom-grid">
+    <div>
+      <div class="sec-title">Education</div>
+      <div class="edu-row">
+        <strong>Ph.D. in Information Technology</strong> &mdash; IMD / UFRN <span class="edu-meta">(2026 &ndash; 2029 Exp.) &middot; GameLab &amp; Metrópole IA</span>
+      </div>
+      <div class="edu-row">
+        <strong>ICT Residency in Artificial Intelligence</strong> &mdash; USP <span class="edu-meta">(Oct 2025 &ndash; Feb 2026) &middot; Cohort 44</span>
+      </div>
+      <div class="edu-row">
+        <strong>M.Sc. in Psychobiology</strong> &mdash; UFRN <span class="edu-meta">(2024 &ndash; 2026) &middot; Behavioral &amp; Motivational Science</span>
+      </div>
+      <div class="edu-row">
+        <strong>Postgrad. in Neuroscience</strong> &mdash; PUCRS <span class="edu-meta">(2022 &ndash; 2023)</span> &bull; <strong>Biophysics</strong> &mdash; CIEPH <span class="edu-meta">(2017 &ndash; 2018)</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="sec-title">Technical Stack &amp; Credentials</div>
+      <div class="skill-row">
+        <strong>GenAI &amp; Agents:</strong> Python, LLMs/SLMs, RAG, Multi-Agent Systems (CrewAI, Google ADK, Agno, LangChain), Vector DBs, NLP, Open-Source (<a href="https://github.com/daniballester-ai/MyLLMbot">MyLLMbot</a>).
+      </div>
+      <div class="skill-row">
+        <strong>Data &amp; Cloud:</strong> Statistical &amp; Behavioral Modeling, Linear Mixed Models, Time Series, Streamlit, Docker, REST APIs, T-SQL, SQL Server, Oracle, Azure, GCP, Power BI.
+      </div>
+      <div class="skill-row">
+        <strong>Credentials &amp; Languages:</strong> PMP, Scrum Master (SMC), SPOC, SDC &middot; Portuguese (Native), English (Professional Working).
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
